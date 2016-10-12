@@ -5,4 +5,4 @@ First of all, we’d like you to understand that Code-with-Us (formerly known as
 
 If you’re interested in following how and why we’re making decisions about the evolution of Code-with-Us, please see our [blog](https://bcdevexchange.org/blog/).
 
-If you’d like to make suggestions on how Code-with-Us could be done better, please open an issue in this repo and share your ideas.
+If you’d like to make suggestions on how Code-with-Us could be better, please open an issue in this repo and share your ideas.
