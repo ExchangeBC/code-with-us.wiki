@@ -4,4 +4,4 @@ If you are assigned the work, you'll get a notification on the GitHub issue and 
 
 **Please understand:** having the issue assigned to you isn't a guarantee of payment -- it simply means that only _your_ code will be evaluated for payment at the end of the assignment period. Payment is still dependent on your code (or artifact) meeting the **Acceptance Criteria** and being merged. Because of this, we encourage you to work closely with the issuer on your solution and submit code iteratively, rather than in one big package right before the Milestone. Doing this will help ensure you’re on the right track and that your final pull request will be accepted and paid for.
   
-If you're not able to satisfy the Acceptance Criteria by the Milestone, it will be up to the issuer whether to extend the date, or to reassign the work to another developer who sent a proposal. 
+If you're not able to satisfy the Acceptance Criteria by the Milestone, it will be up to the issuer whether to extend the date, or to reassign the work to another developer. 
