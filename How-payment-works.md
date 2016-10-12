@@ -1,4 +1,4 @@
-Getting paid for your work on a Code-with-Us opportunity is based on your pull request meeting the Acceptance Criteria and being merged by the issuer.
+Each Code-with-Us opportunity is tagged with a fixed dollar amount. Getting paid is based on your pull request meeting the Acceptance Criteria and being merged by the issuer.
 
 The issuer will notify you via the GitHub comments section on the Pull Request if your code will be accepted and merged. If your pull request is merged, they’ll ask you to indicate how you’d like to be paid. Currently, your options are:
 * PayPal
