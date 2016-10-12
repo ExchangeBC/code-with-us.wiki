@@ -18,7 +18,7 @@ If you’re not already registered as a supplier to the Province of B.C., you’
 * Billing address
 * Phone number
 
-Then, to get set up to receive an EFT payment, you’ll need to complete this form and mail it into the product owner with either a VOID cheque or bank stamp. (The good news is, once you’ve done this once, you’ll be all set up for future work you do.)
+Then, to get set up to receive an EFT payment, you’ll need to complete [this form](http://www2.gov.bc.ca/assets/gov/family-and-social-supports/child-care/direct_deposit_application.pdf) and mail it into the product owner with either a VOID cheque or bank stamp. (The good news is, once you’ve done this once, you’ll be all set up for future work you do.)
 
 ## Getting paid by cheque
 If you’re not already registered as a vendor with the Province of B.C., you’ll need to submit this information to the issuer:
