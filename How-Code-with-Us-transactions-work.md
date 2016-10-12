@@ -1,5 +1,4 @@
-## How Code-with-Us transactions work
-1. Code with Us paid opportunities are advertised as soon as they are available on our [Code with Us](https://bcdevexchange.org/developers/) page. 
+1. Paid opportunities are advertised as soon as they are available on our [Code with Us](https://bcdevexchange.org/developers/) page. 
 2. Each opportunity is an Issue in GitHub, labeled with “Help Wanted” and a fixed dollar amount.
 3. The **User Story** and **Acceptance Criteria** describe what the issuer is looking for.
 4. In the **How to Contribute** section, a **Proposal Period** is stated. During this period you can  ask questions in the comments sections of the issue, and even suggest changes to the Acceptance Criteria.
