@@ -13,7 +13,7 @@ Once you have your PayPal Business account, you will need to create a “Pay Now
 * [Add a PayPal buy now button](https://www.paypal.com/bt/cgi-bin/webscr?cmd=_singleitem-intro-outside)
 
 ### Getting paid via Direct Deposit (EFT)
-If you’re not already registered as a supplier to the Province of B.C., you’ll need to submit this information to the issuer:
+If you’re not already registered as a supplier to the Province of B.C., you’ll need to submit this information to the opportunity contact (if he or she merges your code, the issuer will be in contact with you by email regarding your preferred payment method):
 * Legal Name or Business Name
 * Billing address
 * Phone number
@@ -21,7 +21,7 @@ If you’re not already registered as a supplier to the Province of B.C., you’
 Then, to get set up to receive an EFT payment, you’ll need to complete [this form](http://www2.gov.bc.ca/assets/gov/family-and-social-supports/child-care/direct_deposit_application.pdf) and mail it into the product owner with either a VOID cheque or bank stamp. (The good news is, once you’ve done this once, you’ll be all set up for future work you do.)
 
 ### Getting paid by cheque
-If you’re not already registered as a vendor with the Province of B.C., you’ll need to submit this information to the issuer:
+If you’re not already registered as a vendor with the Province of B.C., you’ll need to submit this information to the opportunity contact (if he or she merges your code, the issuer will be in contact with you by email regarding your preferred payment method):
 * Legal Name or Business Name
 * Billing address
 * Phone number
