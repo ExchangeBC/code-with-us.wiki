@@ -1,7 +1,5 @@
 Essentially it’s cash for code. Here are the steps:
 
-We label a GitHub issue with a “Help Wanted” and a “$ Amount."
-
 1. We label a GitHub issue with a “Help Wanted” and a “$ Amount."
 2. In the issue, we include Acceptance Criteria that describes what we want.
 3. There is a Proposal Period when the issue is posted for developers to read the issue and ask us questions in the issue comments. 
