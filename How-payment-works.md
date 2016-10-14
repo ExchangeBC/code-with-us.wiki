@@ -1,7 +1,7 @@
 Each Code-with-Us opportunity is tagged with a fixed dollar amount. Getting paid is based on your pull request meeting the Acceptance Criteria and being merged by the opportunity contact (i.e. a government staff member who is likely a developer with the skills to review code submissions).
 
 The opportunity contact will notify you via the GitHub comments section on the Pull Request if your code will be accepted and merged. If your pull request is merged, they’ll ask how you’d like to be paid. Currently, your options are:
-* PayPal
+* Credit Card payment online through a secure payment method that generates a receipt with the developers legal information (e.g. PayPal)
 * Direct Deposit (EFT)
 * Cheque
 
