@@ -1,0 +1,1 @@
+To make sure everyone has access to all the information being exchanged, we’re using GitHub to facilitate all Q&As related to an issue. Post all questions you have on a Code With Us in the issue by using the comment function in GitHub. The government opportunity contact will respond there.
