@@ -4,7 +4,7 @@ We label a GitHub issue with a “Help Wanted” and a “$ Amount."
 
 1. We label a GitHub issue with a “Help Wanted” and a “$ Amount."
 2. In the issue, we include Acceptance Criteria that describes what we want.
-3. There is a 48-hour Proposal Period from the moment the issue is posted for developers to read the issue and ask us questions in the issue comments. 
+3. There is a Proposal Period when the issue is posted for developers to read the issue and ask us questions in the issue comments. 
 4. Developers read the Terms referenced in the GitHub issue.
 5. Only one developer will be assigned to work on an issue. If you are interested in working on the issue, submit a proposal before the end of the Proposal Period by email with the information required stated in the Evaluation Criteria posted in the issue.
 6. We will evaluate the proposals based upon the Evaluation Criteria stated in the issue. The developer with the highest scoring proposal will be offered exclusive right to work on the issue for an agreed upon period of time. We will let everyone know which developer will be assigned the issue in the issue comments and by using the Assignee function in GitHub.
