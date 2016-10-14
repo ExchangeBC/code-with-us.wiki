@@ -1,0 +1,1 @@
+We are setting up a page on [BCDevExchange.org](https://bcdevexchange.org/developers) to list the Pay for Pull issues in a central place.
