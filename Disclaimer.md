@@ -1,5 +1,5 @@
 **Current as of: October 17, 2016**
-Last updated: October 12, 2016
+Last updated: October 14, 2016
  
 This is the wiki for content explaining how our current iteration of Code-with-Us, our experimental model for procuring and paying for code contributions, works.
 
