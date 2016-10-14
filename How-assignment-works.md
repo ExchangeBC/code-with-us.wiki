@@ -1,3 +1,8 @@
+## Send a proposal
+1. Read the How to Contribute section on the issue for what to include in your proposal. 
+2. Email your proposal before the deadline. 
+3. With your proposal, you'll also need to attach a copy of the [Terms](https://github.com/BCDevExchange/code-with-us/wiki/Terms) with the information that's asked for in the **Acceptance** section at the end of the Terms.
+
 When the deadline for receiving proposals has passed, the issuer will evaluate all of the proposals according to the evaluation criteria stated in the **How to Contribute** section. Then he or she will assign the issue to one developer through the Assignee function on the Issue in GitHub. The end of the assignment period will be indicated in the Milestone sidebar.
   
 If you are assigned the work, you'll get a notification on the GitHub issue and see yourself in the Assignee box.
