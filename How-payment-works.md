@@ -13,7 +13,7 @@ If you meet the acceptance criteria and your code is merged, provide a receipt f
 
 * Date
 * Legal Name or Legal Business Name
-* A brief description of the work 
+* A brief description of the work including the name of the issue in GitHub
 
 ####Getting setup with PayPal
 If you want to get paid via PayPal, you'll need a business account.
@@ -36,7 +36,7 @@ If you meet the acceptance criteria and your code is merged, provide a receipt f
 
 * Date
 * Legal Name or Legal Business Name
-* A brief description of the work 
+* A brief description of the work including the name of the issue in GitHub.
 
 ### Getting paid by cheque
 If you’re not already registered as a vendor with the Province of B.C., you’ll need to submit this information to the opportunity contact (if he or she merges your code, the opportunity contact will be in contact with you by email regarding your preferred payment method):
@@ -49,4 +49,4 @@ If you meet the acceptance criteria and your code is merged, provide a receipt f
 
 * Date
 * Legal Name or Legal Business Name
-* A brief description of the work
+* A brief description of the work including the name of the issue in GitHub
