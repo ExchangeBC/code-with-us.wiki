@@ -41,11 +41,11 @@ For now, we have to manually create your profile on bcdevexchange.org. (In the f
 
 In your repo:
 
-* Create a README.md file. This should include basic info about your repo. [(Here's an example)] (https://github.com/BCDevExchange/design/blob/master/README.md) 
+* Create a README.md file. This should include basic info about your repo. ([Here's an example] (https://github.com/BCDevExchange/design/blob/master/README.md)) 
 
-* Create a CONTRIBUTING.md file. You can copy [this one] (https://github.com/BCDevExchange/design/blob/master/CONTRIBUTING.md).
+* Create a CONTRIBUTING.md file. (You can copy [this one] (https://github.com/BCDevExchange/design/blob/master/CONTRIBUTING.md).)
 
-* Create the CODE-OF-CONDUCT.md file. You can copy [this one] (https://github.com/BCDevExchange/design/blob/master/CODE-OF-CONDUCT.md). 
+* Create the CODE-OF-CONDUCT.md file. (You can copy [this one] (https://github.com/BCDevExchange/design/blob/master/CODE-OF-CONDUCT.md).) 
 
 * Create a LICENCE.md file. 
 
