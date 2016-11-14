@@ -16,11 +16,12 @@
 
 * Get **IPP clearance** (i.e. code, documents). Make sure you do any necessary consultation with your IPP folks to get clearance to share and licence your code (or other artifacts that will be produced out of the opportunity) in the open on GitHub.
 
+
 ### Creating a profile page for your program on [**bcdevexchange.org**] (https://bcdevexchange.org/programs/)
 
 For now, we have to manually create your profile on bcdevexchange.org. (In the future, you'll be able to create and edit it yourself.)
 
-Send us:
+[**Send us**] (mailto:bcdevexchange@gov.bc.ca):
 - Program name
 - Program description
 - Logo or image for the program
@@ -29,5 +30,23 @@ Send us:
 - Links to your GitHub repo(s)
 
 
+### Getting started in GitHub
+
+* Read the [**GitHub Guide for BC Government Employees**] (https://github.com/bcgov/guide-for-open-source-projects).
+
+
+### Setting up your repo under [**github.com/bcgov**] (https://github.com/bcgov)
+
+* If you don't already have a repository here, [**contact us**] (mailto:bcdevexchange@gov.bc.ca) and we'll give you the necessary permissions to create a new repo here.
+
+In your repo:
+
+* Create a README.md file. This should include basic info about your repo. [(Here's an example)] (https://github.com/BCDevExchange/design/blob/master/README.md) 
+
+* Create a CONTRIBUTING.md file. You can copy [this one] (https://github.com/BCDevExchange/design/blob/master/CONTRIBUTING.md).
+
+* Create the CODE-OF-CONDUCT.md file. You can copy [this one] (https://github.com/BCDevExchange/design/blob/master/CODE-OF-CONDUCT.md). 
+
+* Create a LICENCE.md file. 
 
 
