@@ -1,4 +1,4 @@
-### How to prepare
+### First steps
 
 * Read the rest of the pages in this wiki that explain how _Code With Us_ works.
 
@@ -15,6 +15,18 @@
 * Choose the **license(s)** you will use for your repository. [Read this guide.] (https://github.com/bcgov/guide-for-open-source-projects/blob/18f-pages/_pages/Licenses.md)
 
 * Get **IPP clearance** (i.e. code, documents). Make sure you do any necessary consultation with your IPP folks to get clearance to share and licence your code (or other artifacts that will be produced out of the opportunity) in the open on GitHub.
+
+### Creating a profile page for your program on [**bcdevexchange.org**] (https://bcdevexchange.org/programs/)
+
+For now, we have to manually create your profile on bcdevexchange.org. (In the future, you'll be able to create and edit it yourself.)
+
+Send us:
+- Program name
+- Program description
+- Logo or image for the program
+- Titles and hyperlinks for any APIs or resources you would like listed 
+- Names, titles, email address, and headshot for each staff member you'd like listed
+- Links to your GitHub repo(s)
 
 
 
