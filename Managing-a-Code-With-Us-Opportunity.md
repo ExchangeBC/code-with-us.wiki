@@ -10,6 +10,7 @@ This page is for government/public sector people in British Columbia who would l
 * [Setting up your repo under github.com/bcgov] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#setting-up-your-repo-under-githubcombcgov)
 * [Creating the Code With Us Terms for your repo] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#creating-the-code-with-us-terms-for-your-repo)
 * [Listing the opportunity] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#listing-the-opportunity)
+* [Labelling the issue] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#labelling-the-issue)
 
 ***
 
