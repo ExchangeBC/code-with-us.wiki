@@ -50,3 +50,25 @@ In your repo:
 * Create a LICENCE.md file. 
 
 
+### Creating the _Code With Us_ Terms for your repo
+
+1. Download [this Word template] (https://github.com/BCDevExchange/code-with-us/raw/master/Code%20with%20Us%20Paid%20Terms%20FINAL_Template.docx).
+2. In the text box on page 5, insert the appropriate information for your ministry of program.
+
+![text box on page 5](https://github.com/BCDevExchange/code-with-us/raw/master/customize%20terms.png)
+
+3. Send the document to [Mark Wilson](mailto:mark.wilson@gov.bc.ca). He'll create a fillable PDF and send it back to you.
+4. Upload the PDF to the Code tab in your repo.
+
+
+### Listing the opportunity
+
+The details of a _Code With Us_ opportunity are posted as a **Comment** on an **Issue**. ([Here's an example] (https://github.com/BCDevExchange/design/issues/1).)
+
+* Create a new Issue and give it an intuitive title.
+
+In a Comment, compose content under the following headings:
+
+- "**Background**" (optional) - You might want to explain some context to which the opportunity is related.
+- "**User story**" (optional) - You might want to express the output you're paying for in terms of what it enables users to do. 
+- 
