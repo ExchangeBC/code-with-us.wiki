@@ -80,9 +80,7 @@ In your repo:
 
 The details of a _Code With Us_ opportunity are posted as a **Comment** on an **Issue**. ([Here's an example] (https://github.com/BCDevExchange/design/issues/1).)
 
-* Create a new Issue and give it an intuitive title.
-
-In a Comment, compose content under the following headings:
-
+* Create a new **Issue** in your repo. Give it a good title. :)
+* On the Issue page, create a  new **Comment**. Within the body of the Comment, compose content under the following headings:
 * "**Background**" (optional) - You might want to explain some context to which the opportunity is related.
 * "**User story**" (optional) - You might want to express the output you're paying for in terms of what it enables users to do. 
