@@ -47,7 +47,7 @@ For now, we have to manually create your profile on bcdevexchange.org. (In the f
 
 ## Getting started in GitHub
 
-* Read the [**GitHub Guide for BC Government Employees**] (https://github.com/bcgov/guide-for-open-source-projects).
+* Read bcgov's [**Guide for Open-Source Projects**] (https://github.com/bcgov/guide-for-open-source-projects).
 
 
 ## Setting up your repo under [**github.com/bcgov**] (https://github.com/bcgov)
