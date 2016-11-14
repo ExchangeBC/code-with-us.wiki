@@ -122,3 +122,10 @@ Create the following labels. The colour codes indicated must be used to ensure t
 * in progress - blue (#0052cc)
 * $[dollar value of your opportunity] - blue (#0052cc)
 * skills (e.g. Java) - orange (#eb6420)
+
+***
+For more basics, see the [GitHub Guide on Creating and editing labels] (https://help.github.com/articles/creating-and-editing-labels-for-issues-and-pull-requests/).
+***
+
+
+
