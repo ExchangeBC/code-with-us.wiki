@@ -69,6 +69,5 @@ The details of a _Code With Us_ opportunity are posted as a **Comment** on an **
 
 In a Comment, compose content under the following headings:
 
-- "**Background**" (optional) - You might want to explain some context to which the opportunity is related.
-- "**User story**" (optional) - You might want to express the output you're paying for in terms of what it enables users to do. 
-- 
+* "**Background**" (optional) - You might want to explain some context to which the opportunity is related.
+* "**User story**" (optional) - You might want to express the output you're paying for in terms of what it enables users to do. 
