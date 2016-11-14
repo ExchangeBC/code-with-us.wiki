@@ -1,4 +1,4 @@
-This page is written to government/public sector product owners/program owners in British Columbia who are interested in creating an open source project and using _Code With Us_ to pay for help from the private sector.
+This page is for government/public sector people in British Columbia who would like to run a _Code With Us_ opportunity.
 
 ***
 
