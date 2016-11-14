@@ -127,5 +127,18 @@ Create the following labels. The colour codes indicated must be used to ensure t
 For more basics, see the [GitHub Guide on Creating and editing labels] (https://help.github.com/articles/creating-and-editing-labels-for-issues-and-pull-requests/).
 ***
 
+Once you're ready to make your opportunity 'go live', add the '**help wanted**' label. This will cause it to appear on our [Code With Us page] (https://bcdevexchange.org/developers/), and on your profile page on bcdevexchange.org.
 
+
+## Receiving proposals
+
+You may want to [set up automatic replies and inbox rules] (https://support.office.com/en-us/article/Setting-up-automatic-replies-and-inbox-rules-in-Outlook-b7b63910-c402-48a3-a313-50d5bd5f80c3) to ensure people who send a proposal get a confirmation back that you've received it. 
+
+
+## Evaluating proposals
+
+
+
+
+ 
 
