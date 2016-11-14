@@ -1,3 +1,14 @@
+## Contents
+
+* [First steps] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#first-steps)
+* [Creating a profile page for your program on bcdevexchange.org] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#creating-a-profile-page-for-your-program-on-bcdevexchangeorg)
+* [Getting started in GitHub] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#getting-started-in-github)
+* [Setting up your repo under github.com/bcgov] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#setting-up-your-repo-under-githubcombcgov)
+* [Creating the Code With Us Terms for your repo] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#creating-the-code-with-us-terms-for-your-repo)
+* [Listing the opportunity] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#listing-the-opportunity)
+
+***
+
 ### First steps
 
 * Read the rest of the pages in this wiki that explain how _Code With Us_ works.
