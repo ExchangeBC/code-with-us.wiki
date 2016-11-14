@@ -1,4 +1,4 @@
-## ### How to prepare
+### How to prepare
 * Read the rest of the pages in this wiki that explain how Code With Us works.
 * Read the Code With Us [Terms](https://github.com/BCDevExchange/code-with-us/raw/master/Code%20with%20Us%20Paid%20Terms%20FINAL_Template.pdf). These are the legal terms which govern your interactions while you manage the opportunity.
 * Designate a **technical contact** (Qualified Receiver). In order to manage a paid opportunity, you will need an in-house person who has the availability and technical expertise to quickly respond to questions that are asked by the proponent on an ongoing basis for the duration of the opportunity, and can make the final decision to accept (or reject) the work that is produced.
