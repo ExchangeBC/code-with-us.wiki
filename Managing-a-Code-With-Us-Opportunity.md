@@ -2,7 +2,7 @@ This page is written to government/public sector product owners/program owners i
 
 ***
 
-## Contents
+### Contents
 
 * [First steps] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#first-steps)
 * [Creating a profile page for your program on bcdevexchange.org] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#creating-a-profile-page-for-your-program-on-bcdevexchangeorg)
@@ -13,7 +13,7 @@ This page is written to government/public sector product owners/program owners i
 
 ***
 
-### First steps
+## First steps
 
 * Read the rest of the pages in this wiki that explain how _Code With Us_ works.
 
@@ -32,7 +32,7 @@ This page is written to government/public sector product owners/program owners i
 * Get **IPP clearance** (i.e. code, documents). Make sure you do any necessary consultation with your IPP folks to get clearance to share and licence your code (or other artifacts that will be produced out of the opportunity) in the open on GitHub.
 
 
-### Creating a profile page for your program on [**bcdevexchange.org**] (https://bcdevexchange.org/programs/)
+## Creating a profile page for your program on [**bcdevexchange.org**] (https://bcdevexchange.org/programs/)
 
 For now, we have to manually create your profile on bcdevexchange.org. (In the future, you'll be able to create and edit it yourself.)
 
@@ -45,7 +45,7 @@ For now, we have to manually create your profile on bcdevexchange.org. (In the f
 - Links to your GitHub repo(s)
 
 
-### Getting started in GitHub
+## Getting started in GitHub
 
 * Read the [**GitHub Guide for BC Government Employees**] (https://github.com/bcgov/guide-for-open-source-projects).
 
@@ -65,7 +65,7 @@ In your repo:
 * Create a LICENCE.md file. 
 
 
-### Creating the _Code With Us_ Terms for your repo
+## Creating the _Code With Us_ Terms for your repo
 
 1. Download [this Word template] (https://github.com/BCDevExchange/code-with-us/raw/master/Code%20with%20Us%20Paid%20Terms%20FINAL_Template.docx).
 2. In the text box on page 5, insert the appropriate information for your ministry or program.
@@ -76,7 +76,7 @@ In your repo:
 4. Upload the PDF to the Code tab in your repo.
 
 
-### Listing the opportunity
+## Listing the opportunity
 
 The details of a _Code With Us_ opportunity are posted as a **Comment** on an **Issue**. ([Here's an example] (https://github.com/BCDevExchange/design/issues/1).)
 
