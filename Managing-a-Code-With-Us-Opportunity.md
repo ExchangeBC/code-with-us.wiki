@@ -84,5 +84,40 @@ The details of a _Code With Us_ opportunity are posted as a **Comment** on an **
 
 * Create a new **Issue** in your repo. Give it a good title. :)
 * On the Issue page, create a  new **Comment**. Within the body of the Comment, compose content under the following headings:
-* "**Background**" (optional) - You might want to explain some context to which the opportunity is related.
-* "**User story**" (optional) - You might want to express the output you're paying for in terms of what it enables users to do. 
+    * "**Background**" (optional) - You might want to explain some context to which the opportunity is related.
+    * "**User story**" (optional) - You might want to express the output you're paying for in terms of what it enables users to do. 
+    * "**How to contribute**" - Customize this text:
+       
+      ""We are offering this issue as a paid opportunity through the BC Developers' Exchange experimental procurement model, [_Code-with-Us_] (https://github.com/BCDevExchange/code-with-us/wiki/Disclaimer).
+
+      To work on this issue, we are accepting proposals until 5:00 PM PDT on Thursday, October 20, 2016. After that time, we     will evaluate the proposals we’ve received, and assign the work to one person by Friday, October 21. 
+
+      [**Here's how assignment works**] (https://github.com/BCDevExchange/code-with-us/wiki/How-assignment-works)"
+
+    * "**What to include in your proposal**" - "This is the section where you are stating the evaluation criteria you will use to evaluate/score proposals. It is at your discretion what mandatory and weighted criteria you wish to use. You can refer to the [Government of B.C.'s section on procurement] (http://www2.gov.bc.ca/gov/content/governments/services-for-government/bc-bid-resources/how-to-buy-services/procurement-process/pre-award/prepare-solicitation-documents/mandatory-and-weighted-criteria) for guidance.
+
+    * "**Acceptance Criteria**" - This is the section where you define the criteria which must be met in order for the assignee to be paid. Include this boilerplate message at the bottom of your acceptance criteria:
+
+      "These criteria must be met in order for you to get paid.
+
+       [**How payment works**] (https://github.com/BCDevExchange/code-with-us/wiki/How-payment-works)"
+
+
+## Labelling the issue
+
+Labels show the skills that are required to do the work, and how much $$ is being offered, and the status.
+
+![labels](https://github.com/BCDevExchange/code-with-us/raw/master/labels.png)
+
+To put labels on your Issue, you'll need to first create them in your repo:
+
+* In the **Issues** tab, click on the **Labels** button
+
+![manage labels](https://github.com/BCDevExchange/code-with-us/raw/master/manage%20labels.png)
+
+Create the following labels. The colour codes indicated must be used to ensure that the opportunity displays correctly on our [Code With Us page] (https://bcdevexchange.org/developers/), and on your profile page on bcdevexchange.org.
+
+* help wanted - green (#128A0C)
+* in progress - blue (#0052cc)
+* $[dollar value of your opportunity] - blue (#0052cc)
+* skills (e.g. Java) - orange (#eb6420)
