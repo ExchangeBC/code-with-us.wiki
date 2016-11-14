@@ -50,7 +50,7 @@ For now, we have to manually create your profile on bcdevexchange.org. (In the f
 * Read the [**GitHub Guide for BC Government Employees**] (https://github.com/bcgov/guide-for-open-source-projects).
 
 
-### Setting up your repo under [**github.com/bcgov**] (https://github.com/bcgov)
+## Setting up your repo under [**github.com/bcgov**] (https://github.com/bcgov)
 
 * If you don't already have a repository here, [**contact us**] (mailto:bcdevexchange@gov.bc.ca) and we'll give you the necessary permissions to create a new repo here.
 
