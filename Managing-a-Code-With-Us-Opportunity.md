@@ -109,13 +109,13 @@ The details of a _Code With Us_ opportunity are posted as a **Comment** on an **
 
 Labels show the skills that are required to do the work, and how much $$ is being offered, and the status.
 
-![labels](https://github.com/BCDevExchange/code-with-us/raw/master/labels.png)
+    ![labels](https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/labels.png)
 
 To put labels on your Issue, you'll need to first create them in your repo:
 
 * In the **Issues** tab, click on the **Labels** button
 
-![manage labels](https://github.com/BCDevExchange/code-with-us/raw/master/manage%20labels.png)
+    ![manage labels](https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/manage-labels.png)
 
 Create the following labels. The colour codes indicated must be used to ensure that the opportunity displays correctly on our [Code With Us page] (https://bcdevexchange.org/developers/), and on your profile page on bcdevexchange.org.
 
