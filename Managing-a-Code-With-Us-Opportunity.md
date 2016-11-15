@@ -119,10 +119,10 @@ To put labels on your Issue, you'll need to first create them in your repo:
 
 Create the following labels. The colour codes indicated must be used to ensure that the opportunity displays correctly on our [Code With Us page] (https://bcdevexchange.org/developers/), and on your profile page on bcdevexchange.org.
 
-* ![help wanted] (https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/help-wanted.png) - green (#128A0C)
-* ![in progress] (https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/in-progress.png) - blue (#0052cc)
-* Dollar value for the opportunity (e.g. ![dollar value of your opportunity] (https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/money-label.png) - blue (#0052cc)
-* Skills labels (e.g. ![JavaScript label] (https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/JavaScript.png) ![mean.js label] (https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/mean-js.png)) - orange (#eb6420)
+* ![help wanted] (https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/help-wanted.png) - colour = #128A0C
+* ![in progress] (https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/in-progress.png) - colour = #0052cc
+* Dollar value for the opportunity (e.g. ![dollar value of your opportunity] (https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/money-label.png)- colour = #0052cc
+* Skills labels (e.g. ![JavaScript label] (https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/JavaScript.png) ![mean.js label] (https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/mean-js.png)) - colour = #eb6420
 
 ***
 For more basics, see the [GitHub Guide on Creating and editing labels] (https://help.github.com/articles/creating-and-editing-labels-for-issues-and-pull-requests/).
