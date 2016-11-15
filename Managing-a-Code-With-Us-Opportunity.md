@@ -127,7 +127,7 @@ Create the following labels. The colour codes indicated must be used to ensure t
 For more basics, see the [GitHub Guide on Creating and editing labels] (https://help.github.com/articles/creating-and-editing-labels-for-issues-and-pull-requests/).
 ***
 
-Once you're ready to make your opportunity 'go live', add the '**help wanted**' label. This will cause it to appear on our [Code With Us page] (https://bcdevexchange.org/developers/), and on your profile page on bcdevexchange.org.
+Once you're ready to make your opportunity 'go live', add the ![help wanted label] (https://github.com/BCDevExchange/code-with-us/raw/master/help%20wanted%20label.png) label. This will cause it to appear on our [Code With Us page] (https://bcdevexchange.org/developers/), and on your profile page on bcdevexchange.org.
 
 
 ## Receiving proposals
