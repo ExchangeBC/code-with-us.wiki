@@ -129,12 +129,23 @@ Create the following labels. The colour codes indicated must be used to ensure t
 For more basics, see the [GitHub Guide on Creating and editing labels] (https://help.github.com/articles/creating-and-editing-labels-for-issues-and-pull-requests/).
 ***
 
+
+## Making the opportunity 'go live'
+
 Once you're ready to make your opportunity 'go live', add the ![help wanted label] (https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/help-wanted.png) label. This will cause it to appear on our [Code With Us page] (https://bcdevexchange.org/developers/), and on your profile page on bcdevexchange.org.
+
+Your **technical contact** should post a new comment stating that they are available for questions, and encouraging readers to ask questions.
 
 
 ## Engaging with developers
 
-* Your technical contact will need to be ready to respond to comments on the Issue in GitHub in a timely manner. Read the Province of B.C.'s [guidelines on Citizen Engagement and Social Media] (http://www2.gov.bc.ca/gov/content/about-gov-bc-ca/citizen-centric/ux-toolbox/citizen-engagement-and-social-media) to guide you.
+* Your **technical contact** will need to be ready to respond to comments on the Issue in GitHub in a timely manner. Read the Province of B.C.'s [guidelines on Citizen Engagement and Social Media] (http://www2.gov.bc.ca/gov/content/about-gov-bc-ca/citizen-centric/ux-toolbox/citizen-engagement-and-social-media) for guidance on how to write comments appropriately.
+
+* Strive to respond to new comments within the same business day. Questions received after hours should be responded to the next business day.
+
+* Around **3 hours** before the **proposal period** ends, post a courtesy comment reminding subscribers to get their proposals in on time.
+
+* When the **proposal period** ends, post a comment confirming that you are now closed for proposals, and state a date and time when you expect to post a new comment about the results of your evaluation (i.e. who you are going to assign the opportunity to).
 
 
 ## Receiving proposals
@@ -144,7 +155,16 @@ You may want to [set up automatic replies and inbox rules] (https://support.offi
 
 ## Evaluating proposals
 
+* Before you look at any of the proposals, create an evaluation criteria matrix for scoring the proposals.
+* Each person who is involved in the evaluation should independently score proposals before discussing as a group and coming to consensus.
+* Save the proposals and evaluations in a secure folder for when respondents ask for feedback, and for FOI purposes.
 
+
+## Assigning the opportunity
+
+When you're ready to assign the issue:
+
+* 
 
 
  
