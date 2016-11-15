@@ -11,6 +11,7 @@ This page is for government/public sector people in British Columbia who would l
 * [Creating the Code With Us Terms for your repo] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#creating-the-code-with-us-terms-for-your-repo)
 * [Listing the opportunity] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#listing-the-opportunity)
 * [Labelling the issue] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#labelling-the-issue)
+* [Engaging with developers] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#engaging-with-developers)
 * [Receiving proposals] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity/_edit#receiving-proposals)
 * [Evaluating proposals] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity/_edit#evaluating-proposals)
 
