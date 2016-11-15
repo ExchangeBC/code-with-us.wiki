@@ -72,8 +72,9 @@ In your repo:
 
 You need a specific set of terms for each repository. 
 
-* Download [the template] (https://github.com/BCDevExchange/code-with-us/raw/master/Code%20with%20Us%20Paid%20Terms%20FINAL_Template.docx).
-* In the text box on page 5, insert the appropriate information for your ministry or program. ![text box on page 5](https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/customize-terms.png)
+* Download the [_Code With Us_ Terms template] (https://github.com/BCDevExchange/code-with-us/raw/master/Code%20with%20Us%20Paid%20Terms%20FINAL_Template.docx).
+* In the text box on page 5, insert the appropriate information for your ministry or program. 
+     ![text box on page 5](https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/customize-terms.png)
 * Once you've done that, send the document to [Mark Wilson](mailto:mark.wilson@gov.bc.ca). He'll turn this into a fillable PDF and send it back to you.
 * Upload the PDF to the **Code** tab in your repo.
 
