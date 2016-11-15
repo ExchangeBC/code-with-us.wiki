@@ -55,7 +55,7 @@ For now, we have to manually create your profile on bcdevexchange.org. (In the f
 
 ## Setting up your repo under [**github.com/bcgov**] (https://github.com/bcgov)
 
-* If you don't already have a repository here, [**contact us**] (mailto:bcdevexchange@gov.bc.ca) and we'll give you the necessary permissions to create a new repo here.
+* If you don't already have a repository under /bcgov, [**contact us**] (mailto:bcdevexchange@gov.bc.ca) and we'll give you the necessary permissions to create a new repo here.
 
 In your repo:
 
