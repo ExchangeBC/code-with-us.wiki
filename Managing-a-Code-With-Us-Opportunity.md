@@ -57,13 +57,13 @@ For now, we have to manually create your profile on bcdevexchange.org. (In the f
 
 In your repo:
 
-* Create a README.md file. This should include basic info about your repo. ([Here's an example] (https://github.com/BCDevExchange/design/blob/master/README.md)) 
+* Create a **README.md** file. This should include basic info about your repo. ([Here's an example] (https://github.com/BCDevExchange/design/blob/master/README.md)) 
 
-* Create a CONTRIBUTING.md file. (You can copy [this one] (https://github.com/BCDevExchange/design/blob/master/CONTRIBUTING.md).)
+* Create a **CONTRIBUTING.md** file. (You can copy [this one] (https://github.com/BCDevExchange/design/blob/master/CONTRIBUTING.md).)
 
-* Create the CODE-OF-CONDUCT.md file. (You can copy [this one] (https://github.com/BCDevExchange/design/blob/master/CODE-OF-CONDUCT.md).) 
+* Create the **CODE-OF-CONDUCT.md** file. (You can copy [this one] (https://github.com/BCDevExchange/design/blob/master/CODE-OF-CONDUCT.md).) 
 
-* Create a LICENCE.md file. 
+* Create a **LICENCE.md** file. 
 
 
 ## Creating the _Code With Us_ Terms for your repo
@@ -73,7 +73,7 @@ You need a specific set of terms for each repository.
 * Download [the template] (https://github.com/BCDevExchange/code-with-us/raw/master/Code%20with%20Us%20Paid%20Terms%20FINAL_Template.docx).
 * In the text box on page 5, insert the appropriate information for your ministry or program.
 
-![text box on page 5](https://github.com/BCDevExchange/code-with-us/raw/master/customize%20terms.png)
+![text box on page 5](https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/customize-terms.png)
 
 * Once you've done that, send the document to [Mark Wilson](mailto:mark.wilson@gov.bc.ca). He'll turn this into a fillable PDF and send it back to you.
 * Upload the PDF to the **Code** tab in your repo.
