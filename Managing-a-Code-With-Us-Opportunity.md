@@ -131,6 +131,11 @@ For more basics, see the [GitHub Guide on Creating and editing labels] (https://
 Once you're ready to make your opportunity 'go live', add the ![help wanted label] (https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/help-wanted.png) label. This will cause it to appear on our [Code With Us page] (https://bcdevexchange.org/developers/), and on your profile page on bcdevexchange.org.
 
 
+## Engaging with developers
+
+* Your technical contact will need to be ready to respond to comments on the Issue in GitHub in a timely manner. Read the Province of B.C.'s [guidelines on Citizen Engagement and Social Media] (http://www2.gov.bc.ca/gov/content/about-gov-bc-ca/citizen-centric/ux-toolbox/citizen-engagement-and-social-media) to guide you.
+
+
 ## Receiving proposals
 
 You may want to [set up automatic replies and inbox rules] (https://support.office.com/en-us/article/Setting-up-automatic-replies-and-inbox-rules-in-Outlook-b7b63910-c402-48a3-a313-50d5bd5f80c3) to ensure people who send a proposal get a confirmation back that you've received it. 
