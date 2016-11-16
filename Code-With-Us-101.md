@@ -1,4 +1,5 @@
-Code With Us is an experimental procurement model. Here are the steps:
+
+In a nutshell, here's how _Code With Us_ works:
 
 1. We label a GitHub issue with a “Help Wanted” and a “$ Amount."
 2. In the issue, we include Acceptance Criteria that describes what we want.
