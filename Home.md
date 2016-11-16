@@ -1,6 +1,6 @@
 Welcome to the _Code With Us_ wiki!
 
-We at the [BC Developers' Exchange](https://bcdevexchange.org/). We're trying to find new ways for British Columbia's public sector, developers, entrepreneurs, and other professionals to collaborate on digital products that serve the public.
+We at the [BC Developers' Exchange](https://bcdevexchange.org/) are trying to find new ways for British Columbia's public sector, developers, entrepreneurs, and other professionals to collaborate on digital products that serve the public.
 
 _Code With Us_ is an experiment we're iterating on to find alternatives to traditional procurement.
 
