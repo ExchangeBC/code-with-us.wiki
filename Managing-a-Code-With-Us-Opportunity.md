@@ -162,9 +162,44 @@ You may want to [set up automatic replies and inbox rules] (https://support.offi
 
 ## Assigning the opportunity
 
-When you're ready to assign the issue:
+When you've completed your evaluation and are ready to assign the issue, post a comment that:
 
-* 
+1. Thanks people for their proposals
+2. States the name (and/or GitHub handle) of the person you're making the assignment to
+3. State that you will (privately) give people feedback on proposals if they request it
+
+Here's an example:
+
+![assignment comment - part 1](https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/assignment-1.png)
+![assignment comment - part 2](https://github.com/BCDevExchange/code-with-us/raw/master/images-for-wiki/assignment-2.png)
+
+
+## Working with the assigned developer
+
+Some good things to do:
+
+* Keep all your discussions about the work in comments on GitHub. This way, if something happens and the assigned developer can't complete the task, someone else can pick up where they left off.
+* Encourage the assigned developer to submit their work early and often so you can ensure they're on the right track. The goal is an efficient and reasonable collaboration that ensures the Acceptance Criteria is met by the targeted deadline/milestone.
+* To accommodate minor changes/extra tweaks, it's OK to go over the deadline by a day or two. Keep in mind that if the solution meets the Acceptance Criteria, that's all that the developer is really obligated to deliver for payment.
+* If the developer has failed to deliver by the deadline, and you don't think that extending the deadline will result in the Acceptance Criteria being met, you have the option to reassign the work to another developer (i.e. the person who scored 2nd during your evaluations). This is a tough call -- it is at your discretion to decide what is fair to both you, the assigned developer, and the other people who submitted proposals.
+
+
+## Accepting the work
+
+* Merge the code into your master if it meets the acceptance criteria. 
+* In the comments section of the issue, notify the developer you have accepted his or her code.
+* Close the issue in GitHub.
+
+
+## Paying the developer
+
+* Contact the developer privately to reiterate their [options for getting paid](https://github.com/BCDevExchange/code-with-us/wiki/How-payment-works). 
+* Provide necessary forms by email to developer if they have selected payment by cheque or electronic fund transfer.
+* Notify your Expense Authority that you merged the code.
+
+
+
+
 
 
  
