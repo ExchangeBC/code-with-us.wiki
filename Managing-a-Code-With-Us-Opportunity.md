@@ -14,6 +14,10 @@ This page is for government/public sector people in British Columbia who would l
 * [Engaging with developers] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#engaging-with-developers)
 * [Receiving proposals] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity/_edit#receiving-proposals)
 * [Evaluating proposals] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity/_edit#evaluating-proposals)
+* [Assigning the opportunity] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#assigning-the-opportunity)
+* [Working with the assigned developer] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#working-with-the-assigned-developer)
+* [Accepting the work] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#accepting-the-work)
+* [Paying the developer] (https://github.com/BCDevExchange/code-with-us/wiki/Managing-a-Code-With-Us-Opportunity#paying-the-developer)
 
 ***
 
