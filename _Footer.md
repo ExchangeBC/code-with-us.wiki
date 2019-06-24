@@ -1,3 +1,2 @@
-**Feedback**
-
-Got a question about any of this, or have a suggestion for how to make this content better? Please [open an issue](https://github.com/BCDevExchange/code-with-us/issues/new) and let us know.
+### We want your feedback 📥
+If you have an idea for improving the Code With Us process or the content in this wiki, please [open an issue](https://github.com/BCDevExchange/code-with-us/issues/new) and share your ideas.
